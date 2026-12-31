@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#061425">
+<meta property="og:title" content="James가 찾는 최고의 리퍼럴 한눈에 보기">
+<meta property="og:description" content="BNI UNION · 공유받은 비밀번호로 리퍼럴 지도와 상황별 소개 문구를 확인하세요.">
+<title>James의 리퍼럴 지도 | BNI UNION</title>
+<link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;--gold:#f4ce86;--line:#36485b}
+body{margin:0;background:#061425;color:#fff;font:16px/1.65 -apple-system,BlinkMacSystemFont,'Malgun Gothic',sans-serif;word-break:keep-all;letter-spacing:-.025em}
+[hidden]{display:none!important}
+button,a,input{font:inherit;color:inherit}
+button,a{border-radius:9px;padding:9px 16px;display:inline-flex;align-items:center;justify-content:center;border:1px solid #526278;cursor:pointer;background:transparent;text-decoration:none;min-height:44px;font-weight:600}
+button:hover,a:hover{border-color:var(--gold);color:var(--gold)}
+:focus-visible{outline:3px solid #8dcaff;outline-offset:4px}
+button:disabled{opacity:.65;cursor:wait}
+.gold{color:#091629;border:0;background:linear-gradient(110deg,#fae3af,#e5b468)}
+.gold:hover{background:#ffe6b3;color:#07152b}
+h1,h2,p,blockquote{margin:0}
+#gate{min-height:100vh;min-height:100svh;display:grid;grid-template-columns:minmax(0,1fr);place-items:center;padding:24px 16px;background:radial-gradient(ellipse at 50% 10%,#1b395a 0%,#081b31 52%,#04101e 95%)}
+form{width:min(100%,420px);text-align:center;padding:38px clamp(20px,6vw,40px) 20px;background:#091b30eb;border:1px solid #887554;border-radius:20px;box-shadow:0 30px 90px #0004}
+.brand{color:var(--gold);font:bold italic 33px Georgia,serif}
+.eyebrow{color:#d5bb8a;font-size:12px;letter-spacing:.16em;font-weight:700}
+.rule{margin:26px auto 23px;height:1px;background:linear-gradient(90deg,transparent,#bc9f69,transparent)}
+.rule:after{content:"";display:block;margin:auto;width:9px;height:9px;transform:translateY(-4px) rotate(45deg);background:#e9bf78}
+h1{font-size:clamp(26px,6vw,32px);letter-spacing:-.05em}
+label{display:block;color:#c2cfe0;margin:6px 0 20px;font-size:15px}
+input{display:block;width:100%;padding:12px 0 12px .48em;font:24px monospace;text-align:center;letter-spacing:.48em;background:#041326;border:1px solid #60738d;border-radius:9px}
+form button{width:100%;margin-top:12px;padding:12px}
+#msg{color:#ffbcaf;font-size:14px;margin-top:10px;min-height:24px}
+main{max-width:1160px;margin:auto;padding:0 20px 60px}
+header,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{padding:18px 0;justify-content:space-between}
+header .brand{font-size:24px}
+header button,.row a{font-size:14px;padding:8px 13px}
+#frame{border:1px solid #756448;border-radius:12px;overflow:auto;background:#020c18}
+img{display:block;width:100%;cursor:zoom-in}
+img.large{width:max(150%,1536px);cursor:zoom-out}
+.tools{margin:14px 0 30px;justify-content:center}
+section{border-top:1px solid var(--line);padding:28px 0}
+h2{font-size:clamp(23px,4vw,30px);margin:4px 0 10px}
+p{color:#cbd6e4}
+#topics{margin:22px 0 16px;gap:8px}
+#topics button{font-size:15px}
+[aria-pressed=true]{color:var(--gold);background:#2f2a20;border-color:#c3a367}
+article{background:#102339;padding:clamp(16px,4vw,32px);border-radius:16px}
+#partners{font-size:15px;color:var(--gold)}
+#voice{font-size:20px;font-weight:700;margin:9px 0 15px}
+#phrase{padding:16px 0 16px;border-top:1px solid #374b60;user-select:text}
+small{display:block;color:#abbdd2;margin:16px 0}
+#notice{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);background:white;color:#102136;border-radius:10px;padding:12px 20px;text-align:center;width:max-content;max-width:90%;box-shadow:0 4px 20px #0004}
+#notice:empty{display:none}
+@media(max-width:550px){main{padding:0 10px 32px}.row{gap:6px}button,.row a,header button,#topics button{padding:8px 10px;font-size:14px}#topics button{flex:auto}header{padding:12px 2px}.tools{margin-bottom:20px}section{padding:20px 4px}}
+</style></head>
+<body>
+<div id="gate">
+<form id="unlock" novalidate>
+<div class="brand">James</div>
+<div class="eyebrow">METLIFE　·　BNI UNION</div>
+<div class="rule"></div>
+<h1>BNI 리퍼럴 지도</h1>
+<label for="pin">공유받은 비밀번호 6자리를 입력하세요.</label>
+<input id="pin" type="password" inputmode="numeric" autocomplete="off" required pattern="[0-9]{6}" aria-describedby="msg">
+<button id="openMap" class="gold" type="submit">리퍼럴 지도 열기</button>
+<div id="msg" role="alert"></div>
+<noscript>지도를 열려면 자바스크립트를 켜 주세요.</noscript>
+</form></div>
+<main hidden id="view">
+<header><span class="brand">James</span><div class="row"><button id="share">링크 공유</button><button id="lock">다시 잠금</button></div></header>
+<div id="frame"><img id="poster" alt="James가 찾는 최고의 리퍼럴 한눈에 보기"></div>
+<div class="row tools"><button id="zoom">지도 확대</button><a id="save" download="James-BNI.jpg">이미지 저장</a></div>
+<section>
+<div class="eyebrow">BNI UNION</div>
+<h2>어떤 대표님을 소개하면 좋을까요?</h2>
+<p>연매출 100억~1,000억 원의 비상장기업을 직접 경영하는 대표님을 우선 찾습니다. 한국에서 사업하는 외국인 대표님과 수출 비중이 높은 제조기업 대표님도 환영합니다.</p>
+<h2 style="margin-top:28px">대표님의 고민을 골라 보세요</h2>
+<p>상황에 맞는 소개 문구를 복사해 대표님께 먼저 의사를 물어보세요.</p>
+<div class="row" id="topics"></div>
+<article aria-live="polite"><p id="partners"></p><blockquote id="voice"></blockquote><p id="phrase"></p><button class="gold" id="copy">소개 문구 복사</button></article>
+<small>대표님이 동의하시면 세 분이 함께하는 대화방에서 연결해 주세요. 처음에는 상담 주제만 알려 주셔도 됩니다.</small>
+</section></main><div role="status" id="notice"></div>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+let encrypted,uri,timer;
+function tell(t){$('notice').textContent=t;clearTimeout(timer);timer=setTimeout(()=>$('notice').textContent='',2600)}
+async function decrypt(bytes,pin){
+ const start=await crypto.subtle.importKey('raw',new TextEncoder().encode(pin),'PBKDF2',false,['deriveKey']);
+ const key=await crypto.subtle.deriveKey({name:'PBKDF2',salt:bytes.slice(0,16),iterations:600000,hash:'SHA-256'},start,{name:'AES-GCM',length:256},false,['decrypt']);
+ const plain=await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes.slice(16,28)},key,bytes.slice(28));
+ const len=new DataView(plain).getUint32(0);
+ return [JSON.parse(new TextDecoder().decode(new Uint8Array(plain,4,len))),new Blob([plain.slice(4+len)],{type:'image/jpeg'})]
+}
+function show(info,photo){
+ uri=URL.createObjectURL(photo);
+ $('poster').src=$('save').href=uri;
+ function select(i){[...$('topics').children].forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));
+ $('partners').textContent='소개 파트너　'+info[i][1];$('voice').textContent=info[i][2];$('phrase').textContent=info[i][3]}
+ info.forEach(([label],i)=>{const b=document.createElement('button');b.textContent=label;b.onclick=()=>select(i);$('topics').appendChild(b)});
+ select(0);$('gate').hidden=true;$('view').hidden=false;scrollTo(0,0);$('share').focus({preventScroll:true})
+}
+$('unlock').onsubmit=async event=>{
+ event.preventDefault();const field=$('pin'),btn=$('openMap');if(btn.disabled)return;
+ if(!/^[0-9]{6}$/.test(field.value)){$('msg').textContent='숫자 6자리를 입력해 주세요.';field.focus();return}
+ btn.disabled=true;field.readOnly=true;btn.textContent='확인 중…';$('msg').textContent='';
+ try{
+ if(!encrypted){const r=await fetch('./map.bin',{credentials:'omit'});if(!r.ok)throw Error();const bytes=new Uint8Array(await r.arrayBuffer());if(bytes.length!==543529)throw Error();encrypted=bytes}
+ show(...await decrypt(encrypted,field.value))
+ }catch(e){$('msg').textContent=e.name==='OperationError'?'비밀번호가 일치하지 않습니다.':'지도를 불러올 수 없습니다. 새로고침해 주세요.';field.focus()}
+ finally{field.value='';field.readOnly=false;btn.disabled=false;btn.textContent='리퍼럴 지도 열기'}
+};
+$('pin').oninput=()=>$('msg').textContent='';
+$('zoom').onclick=$('poster').onclick=()=>{const large=$('poster').classList.toggle('large');$('zoom').textContent=large?'화면에 맞추기':'지도 확대';$('frame').scrollLeft=0};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('phrase').textContent);tell('소개 문구를 복사했습니다.')}catch{const r=document.createRange();r.selectNodeContents($('phrase'));const s=getSelection();s.removeAllRanges();s.addRange(r);tell('선택한 문구를 복사해 주세요.')}};
+$('share').onclick=async()=>{const url=new URL('./',location.href).href;try{if(navigator.share){await navigator.share({title:document.title,url});return}await navigator.clipboard.writeText(url);tell('공유 링크를 복사했습니다.')}catch(e){if(e.name!=='AbortError')prompt('링크를 복사해 주세요.',url)}};
+function lock(){$('view').hidden=true;$('gate').hidden=false;$('pin').value='';$('poster').removeAttribute('src');$('save').removeAttribute('href');if(uri)URL.revokeObjectURL(uri);location.reload()}
+$('lock').onclick=lock;
+window.addEventListener('pagehide',()=>{$('view').hidden=true;$('pin').value='';if(uri)URL.revokeObjectURL(uri)});
+window.addEventListener('pageshow',e=>{if(e.persisted)location.reload()});
+</script></body></html>
